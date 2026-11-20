@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabiluna privacy policy</title>
+<style>
+  :root { --bg: #ffffff; --fg: #18181b; --muted: #52525b; --line: #e4e4e7; --accent: #0f766e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #18181b; --fg: #f4f4f5; --muted: #a1a1aa; --line: #3f3f46; --accent: #14b8a6; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; color: var(--accent); }
+  p.meta { color: var(--muted); margin-top: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  .wrap { overflow-x: auto; }
+  section[lang="ur"] { direction: rtl; text-align: right;
+    font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", system-ui, sans-serif; line-height: 2.1; }
+  section[lang="ur"] h2 { text-align: right; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sabiluna privacy policy</h1>
+<p class="meta">Effective date: 20 November 2026</p>
+
+<p>This policy explains what the Sabiluna app (Android package <code>com.usamarehman.sabiluna</code>) does with
+information. It is published by Usama R. ("we"). Questions: osamarehmanmughal@gmail.com. The current version is at
+https://osamarehman.github.io/sabiluna-privacy/.</p>
+
+<h2>In short</h2>
+<ul>
+  <li>Sabiluna has <strong>no accounts, no ads, no analytics and no crash reporting</strong>.</li>
+  <li>What you enter stays <strong>on your phone</strong>. We do not receive it.</li>
+  <li>Some features fetch content from the internet. Those websites see your IP address and what is requested, as any
+  website does. We do not send them anything that identifies you.</li>
+</ul>
+
+<h2>What stays on your phone</h2>
+<p>These are saved only in the app's storage on your phone: your settings and language, the city you chose or your
+approximate location, notes, bookmarks, your own du'as, the prayer tracker, Tasbih counts, the
+reading streak, the khatm plan, reminders, the last fetched gold, silver and currency rates, and Al-Hizbul Azam PDFs
+you download. Zakat amounts are not saved at all.</p>
+<p>If Android backup is on for your Google account, Android may include this app data in your phone's backup to your
+own Google account, under Google's terms. We cannot see that backup.</p>
+<p>Deleting the app, or clearing its storage in Android Settings, deletes all of it.</p>
+
+<h2>Location</h2>
+<p>If you tap "Use my location", the app asks for <strong>approximate (coarse) location</strong> and reads it once to
+calculate prayer times and the Qibla direction on the phone. It is saved on the phone so the times keep working. It is
+<strong>never sent</strong> to us or anyone else. The app does not use precise location and does not use location in
+the background. Android's location service (on most phones provided by Google Play services) works out the position
+under its own terms. You can pick a city from the list instead and never grant location.</p>
+
+<h2>Internet requests and who receives them</h2>
+<div class="wrap">
+<table>
+  <tr><th>When</th><th>Who receives the request</th><th>What they see</th></tr>
+  <tr><td>You play Quran recitation</td><td>EveryAyah (everyayah.com) and QuranicAudio (download.quranicaudio.com)</td>
+      <td>Your IP address and which recitation file is played</td></tr>
+  <tr><td>The Zakat calculator refreshes rates</td><td>gold-api.com and ExchangeRate-API (open.er-api.com)</td>
+      <td>Your IP address and a fixed request for the day's prices; nothing about you or your wealth</td></tr>
+  <tr><td>You open or download an Al-Hizbul Azam PDF</td><td>Our Kashkol server (bazmeshayeri.com)</td>
+      <td>Your IP address and which PDF; ordinary web-server logs kept by the hosting provider under its standard retention settings</td></tr>
+  <tr><td>You search Masail &amp; Fatawa or open a fatwa</td><td>Jamia Uloom-ul-Islamia Banuri Town's website
+      (www.banuri.edu.pk) and its network provider</td><td>The search and the fatwa pages open on the seminary's own
+      website inside the app's built-in browser, which sends what any browser sends: your IP address, the words you
+      search for (typed or spoken) as part of the search page's address, the pages you open, and the cookies the website
+      sets. The app itself keeps no fatwa text.</td></tr>
+  <tr><td>You browse a seminary's website in the app</td><td>The seminaries' websites (www.banuri.edu.pk,
+      onlinedarulifta.com) and any site you follow a link to</td><td>What any web browser sends: your IP address, the
+      pages you open, and cookies those sites set. Their own privacy policies apply. Bookmarks stay on your
+      phone.</td></tr>
+  <tr><td>You use voice search</td><td>Your phone's speech-recognition service (on many phones Google's, which may
+      send your voice to its servers to recognise it)</td><td>Your voice from when you tap the microphone until you tap
+      Stop, pause for 4 seconds, or 30 seconds pass. The app does not record or keep audio; it receives only the
+      recognised text, which it sends as your search words to www.banuri.edu.pk.</td></tr>
+  <tr><td>You share an ayah or du'a</td><td>The app you choose in the share sheet</td>
+      <td>The card or text you chose to share</td></tr>
+</table>
+</div>
+<p>All requests use encrypted HTTPS connections.</p>
+
+<h2>Permissions</h2>
+<div class="wrap">
+<table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Approximate location</td><td>Prayer times and Qibla for where you are, only when you choose "Use my location"</td></tr>
+  <tr><td>Notifications</td><td>Prayer alarms, reminders before prayers and Jumu'ah, event reminders, the ayah-of-the-day notice</td></tr>
+  <tr><td>Alarms &amp; reminders (exact alarms)</td><td>Making the prayer alarms and reminders sound at the exact minute</td></tr>
+  <tr><td>Do Not Disturb access</td><td>"Silent in salat": silencing the phone during the prayer windows you choose and restoring it after</td></tr>
+  <tr><td>Run at startup</td><td>Setting the alarms again after the phone restarts</td></tr>
+  <tr><td>Vibration</td><td>Tasbih taps, the vibrate-only option, alarms</td></tr>
+  <tr><td>Internet</td><td>The features in the table above</td></tr>
+  <tr><td>Microphone</td><td>Voice search in Masail &amp; Fatawa (Urdu), asked the first time you tap the microphone, and used only from your tap until you stop, pause or 30 seconds pass. Typing works without it.</td></tr>
+</table>
+</div>
+<p>You can turn each one off in Android Settings; the rest of the app keeps working.</p>
+
+<h2>Ads, purchases, accounts</h2>
+<p>There are no ads, no in-app purchases and no sign-in. We do not sell, rent or trade any information.</p>
+
+<h2>Children</h2>
+<p>Sabiluna is a general-audience app and is not directed at children under 13. It does not knowingly collect
+personal information from anyone, including children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted at https://osamarehman.github.io/sabiluna-privacy/ with a new effective date, and important
+changes will be mentioned in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p>Usama R., osamarehmanmughal@gmail.com</p>
+
+<section lang="ur">
+<h2>اردو خلاصہ</h2>
+<ul>
+  <li>سبیلنا میں نہ اکاؤنٹ ہے، نہ اشتہار، نہ اینالیٹکس۔</li>
+  <li>آپ جو کچھ لکھتے یا محفوظ کرتے ہیں (سیٹنگز، نوٹس، بُک مارکس، اپنی دعائیں، نماز ٹریکر، تسبیح، مقام) وہ صرف آپ کے فون پر رہتا ہے۔ ہمیں کچھ نہیں ملتا۔ ایپ حذف کرنے سے سب مٹ جاتا ہے۔</li>
+  <li>"میرا مقام استعمال کریں" پر ایپ صرف اندازاً مقام ایک بار لیتی ہے تاکہ نماز کے اوقات اور قبلہ فون پر ہی حساب ہوں۔ یہ کہیں نہیں بھیجا جاتا۔ پس منظر میں مقام استعمال نہیں ہوتا۔</li>
+  <li>تلاوت سننے، زکوٰۃ کے نرخ، حزب الاعظم کی PDF اور مسائل و فتاویٰ کے لیے انٹرنیٹ استعمال ہوتا ہے۔ یہ ویب سائٹس آپ کا IP ایڈریس اور مانگی گئی چیز دیکھتی ہیں، جیسے ہر ویب سائٹ دیکھتی ہے۔ مسائل و فتاویٰ میں آپ کے تلاش کے الفاظ اور کھولے گئے فتاویٰ کے پتے بنوری ٹاؤن کی ویب سائٹ (www.banuri.edu.pk) کو جاتے ہیں؛ فتویٰ کا متن صرف ایپ چلنے تک یادداشت میں رہتا ہے، محفوظ نہیں ہوتا۔</li>
+  <li>آواز سے تلاش: مائیک دبانے سے لے کر روکنے، 4 سیکنڈ خاموشی یا 30 سیکنڈ تک آپ کی آواز فون کی اسپیچ سروس کو جاتی ہے (بہت سے فونز پر گوگل کی، جو آواز اپنے سرورز کو بھیج سکتی ہے)۔ ایپ کوئی ریکارڈنگ نہیں رکھتی؛ صرف پہچانا گیا متن تلاش کے لیے ویب سائٹ کو جاتا ہے۔</li>
+  <li>اجازتیں: اطلاعات، الارم، "نماز میں خاموش" کے لیے ڈسٹرب نہ کریں، وائبریشن، فون دوبارہ چلنے پر الارم، اور مائیکروفون (آواز سے تلاش کے لیے، پہلی بار مائیک دبانے پر)۔ ہر اجازت Android سیٹنگز میں بند کی جا سکتی ہے۔</li>
+  <li>رابطہ: Usama R.، osamarehmanmughal@gmail.com۔ مکمل پالیسی: https://osamarehman.github.io/sabiluna-privacy/۔</li>
+</ul>
+</section>
+</main>
+</body>
+</html>

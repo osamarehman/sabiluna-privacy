@@ -34,10 +34,18 @@ https://osamarehman.github.io/sabiluna-privacy/.</p>
 
 <h2>In short</h2>
 <ul>
-  <li>Sabiluna has <strong>no accounts, no ads, no analytics and no crash reporting</strong>.</li>
-  <li>What you enter stays <strong>on your phone</strong>. We do not receive it.</li>
+  <li>To use Sabiluna you <strong>sign in with your Google account</strong>. Your name, email address and Google
+  account id are held by <strong>Firebase Authentication</strong>, a Google service, so that you have an account.</li>
+  <li>If the app crashes, a <strong>crash report</strong> goes to <strong>Firebase Crashlytics</strong>. It has no
+  name, email address or account id.</li>
+  <li>If you <strong>send feedback</strong> from the app, your message goes with your name and email address to
+  <strong>Cloud Firestore</strong>, stored in the European Union, so that we can reply.</li>
+  <li>There are <strong>no ads and no analytics</strong>. We do not sell, rent or trade any information.</li>
+  <li>Everything else you enter stays <strong>on your phone</strong>. We do not receive it.</li>
   <li>Some features fetch content from the internet. Those websites see your IP address and what is requested, as any
   website does. We do not send them anything that identifies you.</li>
+  <li>You can <strong>delete your account</strong> in the app at any time (Settings &gt; Account &gt; Delete my
+  account), or ask us by email.</li>
 </ul>
 
 <h2>What stays on your phone</h2>
@@ -48,6 +56,71 @@ you download. Zakat amounts are not saved at all.</p>
 <p>If Android backup is on for your Google account, Android may include this app data in your phone's backup to your
 own Google account, under Google's terms. We cannot see that backup.</p>
 <p>Deleting the app, or clearing its storage in Android Settings, deletes all of it.</p>
+
+<h2>Your account (Google sign-in)</h2>
+<p>The app asks you to sign in with Google before you use it. Google's account chooser on your phone (part of Google
+Play services) handles the sign-in under Google's terms; the app never sees your Google password.</p>
+<p>When you sign in, <strong>Firebase Authentication</strong> (a Google service) creates your Sabiluna account and
+keeps:</p>
+<ul>
+  <li>your <strong>name</strong> and <strong>email address</strong> as your Google account gives them, and the address
+  of your Google profile photo (the app does not use the photo);</li>
+  <li>your <strong>Google account id</strong> and the <strong>Firebase user id</strong> it gives your account;</li>
+  <li>when the account was created and when you last signed in.</li>
+</ul>
+<p>Google sees your phone's IP address when it handles the sign-in. We use these details only to give you an account
+and to know who sent a feedback message. Firebase keeps them until you delete your account. The app keeps you signed
+in on the phone, so it opens without internet once you have signed in. Signing out (Settings &gt; Account &gt; Sign
+out) signs you out on the phone; it does not delete the account.</p>
+<p>Your settings, notes, bookmarks and the rest listed under "What stays on your phone" are <strong>not</strong>
+linked to your account and are not sent anywhere. Prayer alarms, reminders and the home-screen widget work whether
+you are signed in or not.</p>
+
+<h2>Crash reports</h2>
+<p>If the app crashes in a release build, <strong>Firebase Crashlytics</strong> (a Google service) receives a crash
+report: what failed in the app's code (the stack trace), the app version, the phone's model and Android version,
+technical state at the time of the crash (such as free memory and disk space, orientation, whether the phone is
+rooted), the time, and a random installation id that Crashlytics creates for this copy of the app. Crash reports carry
+<strong>no name, no email address and no account id</strong>, and the app adds no other information to them. We use
+them only to find and fix faults. Crashlytics keeps crash reports for 90 days.</p>
+<p>Sabiluna has <strong>no Google Analytics and no other analytics</strong>: the app does not record which screens you
+open or what you do in it.</p>
+
+<h2>Feedback you send</h2>
+<p>About &gt; Send feedback lets you write to us about a problem, a suggestion, a correction to a text, or anything
+else. The form tells you before you send that your name and email address go with the message. When you tap Send, one
+record is stored in <strong>Cloud Firestore</strong> (a Google service) in the <strong>European Union</strong>
+(multi-region <code>eur3</code>). It holds: your message, the kind of message you chose, your name, your email address,
+your Firebase user id, the app version, the phone's platform (Android), the app's language and the time it was
+received. If the phone is offline, the message is saved on the phone and sent once it is online.</p>
+<p>We use it only to read your message, reply to you and improve the app. Only we can read these records; the app can
+add a message but cannot read any back. We keep a message until we no longer need it to answer you or act on it, and
+we delete yours whenever you ask (see "Deleting your account and data"). When our own server exists, we may move the
+messages there under this same policy.</p>
+
+<h2>Who processes your data for us</h2>
+<p>Firebase Authentication, Firebase Crashlytics and Cloud Firestore are provided by <strong>Google LLC</strong> (with
+Google Ireland Limited for users in the European Economic Area and the UK) as our <strong>processor</strong>, under the
+Firebase Data Processing and Security Terms. Google processes this data only to provide these services to us. Firebase
+Authentication and Crashlytics may process data in the United States and other countries where Google has facilities;
+feedback messages are stored in the European Union. Google's own privacy policy is at
+https://policies.google.com/privacy.</p>
+
+<h2 id="delete-account">Deleting your account and data</h2>
+<ul>
+  <li><strong>In the app:</strong> Settings &gt; Account &gt; <strong>Delete my account</strong>. After you confirm,
+  the app deletes your account from Firebase Authentication straight away (Google may ask you to choose your account
+  again first, to confirm it is you), signs you out and returns to the sign-in screen. Firebase then removes the
+  deleted account from its systems under Google's own retention terms.</li>
+  <li><strong>Without the app:</strong> email osamarehmanmughal@gmail.com from the email address of your account, with
+  the subject "Delete my Sabiluna account". We delete your account and every feedback message you sent within 30 days
+  and reply to confirm.</li>
+  <li><strong>Feedback messages</strong> are not removed by deleting the account in the app. To have them deleted, with
+  or without your account, email us as above.</li>
+  <li><strong>Crash reports</strong> carry no account details; Crashlytics deletes them after 90 days.</li>
+  <li><strong>Data on your phone:</strong> deleting the app, or clearing its storage in Android Settings, deletes
+  it.</li>
+</ul>
 
 <h2>Location</h2>
 <p>If you tap "Use my location", the app asks for <strong>approximate (coarse) location</strong> and reads it once to
@@ -81,6 +154,12 @@ under its own terms. You can pick a city from the list instead and never grant l
       recognised text, which it sends as your search words to www.banuri.edu.pk.</td></tr>
   <tr><td>You share an ayah or du'a</td><td>The app you choose in the share sheet</td>
       <td>The card or text you chose to share</td></tr>
+  <tr><td>You sign in, sign out or delete your account</td><td>Google (Google sign-in and Firebase Authentication)</td>
+      <td>Your IP address and your Google account's name, email address and account id (see "Your account")</td></tr>
+  <tr><td>The app crashes</td><td>Google (Firebase Crashlytics)</td>
+      <td>The crash report described under "Crash reports"</td></tr>
+  <tr><td>You send feedback</td><td>Google (Cloud Firestore, European Union)</td>
+      <td>Your message with your name, email address and the details under "Feedback you send"</td></tr>
 </table>
 </div>
 <p>All requests use encrypted HTTPS connections.</p>
@@ -96,18 +175,20 @@ under its own terms. You can pick a city from the list instead and never grant l
   <tr><td>Do Not Disturb access</td><td>"Silent in salat": silencing the phone during the prayer windows you choose and restoring it after</td></tr>
   <tr><td>Run at startup</td><td>Setting the alarms again after the phone restarts</td></tr>
   <tr><td>Vibration</td><td>Tasbih taps, the vibrate-only option, alarms</td></tr>
-  <tr><td>Internet</td><td>The features in the table above</td></tr>
+  <tr><td>Internet</td><td>The features in the table above, the Google sign-in, crash reports and feedback</td></tr>
   <tr><td>Microphone</td><td>Voice search in Masail &amp; Fatawa (Urdu), asked the first time you tap the microphone, and used only from your tap until you stop, pause or 30 seconds pass. Typing works without it.</td></tr>
 </table>
 </div>
 <p>You can turn each one off in Android Settings; the rest of the app keeps working.</p>
 
 <h2>Ads, purchases, accounts</h2>
-<p>There are no ads, no in-app purchases and no sign-in. We do not sell, rent or trade any information.</p>
+<p>There are no ads and no in-app purchases. The only account is the Google sign-in described above. We do not sell,
+rent or trade any information, and we do not use it for advertising.</p>
 
 <h2>Children</h2>
 <p>Sabiluna is a general-audience app and is not directed at children under 13. It does not knowingly collect
-personal information from anyone, including children.</p>
+personal information from children under 13; if you believe a child has signed in, email us and we will delete the
+account.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted at https://osamarehman.github.io/sabiluna-privacy/ with a new effective date, and important
@@ -119,8 +200,12 @@ changes will be mentioned in the app's release notes.</p>
 <section lang="ur">
 <h2>اردو خلاصہ</h2>
 <ul>
-  <li>سبیلنا میں نہ اکاؤنٹ ہے، نہ اشتہار، نہ اینالیٹکس۔</li>
-  <li>آپ جو کچھ لکھتے یا محفوظ کرتے ہیں (سیٹنگز، نوٹس، بُک مارکس، اپنی دعائیں، نماز ٹریکر، تسبیح، مقام) وہ صرف آپ کے فون پر رہتا ہے۔ ہمیں کچھ نہیں ملتا۔ ایپ حذف کرنے سے سب مٹ جاتا ہے۔</li>
+  <li>سبیلنا استعمال کرنے کے لیے اپنے گوگل اکاؤنٹ سے سائن اِن کرنا ہوتا ہے۔ آپ کا نام، ای میل اور گوگل اکاؤنٹ آئی ڈی فائربیس آتھنٹیکیشن (گوگل کی سروس) میں رہتے ہیں، تاکہ آپ کا اکاؤنٹ بنے۔</li>
+  <li>ایپ کریش ہو تو کریش رپورٹ فائربیس کریش لیٹکس کو جاتی ہے۔ اس میں نام، ای میل یا اکاؤنٹ آئی ڈی نہیں ہوتی؛ یہ 90 دن رکھی جاتی ہے۔</li>
+  <li>ایپ سے رائے بھیجیں تو پیغام آپ کے نام اور ای میل کے ساتھ یورپی یونین میں کلاؤڈ فائر اسٹور میں محفوظ ہوتا ہے، تاکہ ہم جواب دے سکیں۔</li>
+  <li>یہ تینوں سروسز گوگل ایل ایل سی ہمارے پروسیسر کے طور پر فراہم کرتی ہے۔ نہ اشتہار ہیں، نہ اینالیٹکس۔</li>
+  <li>اکاؤنٹ حذف کرنا: ایپ میں سیٹنگز &gt; اکاؤنٹ &gt; میرا اکاؤنٹ حذف کریں؛ یا اکاؤنٹ والی ای میل سے osamarehmanmughal@gmail.com پر لکھیں، ہم 30 دن میں اکاؤنٹ اور آپ کی بھیجی ہوئی رائے حذف کر دیں گے۔</li>
+  <li>اس کے علاوہ آپ جو کچھ لکھتے یا محفوظ کرتے ہیں (سیٹنگز، نوٹس، بُک مارکس، اپنی دعائیں، نماز ٹریکر، تسبیح، مقام) وہ صرف آپ کے فون پر رہتا ہے۔ ہمیں کچھ نہیں ملتا۔ ایپ حذف کرنے سے سب مٹ جاتا ہے۔</li>
   <li>"میرا مقام استعمال کریں" پر ایپ صرف اندازاً مقام ایک بار لیتی ہے تاکہ نماز کے اوقات اور قبلہ فون پر ہی حساب ہوں۔ یہ کہیں نہیں بھیجا جاتا۔ پس منظر میں مقام استعمال نہیں ہوتا۔</li>
   <li>تلاوت سننے، زکوٰۃ کے نرخ، حزب الاعظم کی PDF اور مسائل و فتاویٰ کے لیے انٹرنیٹ استعمال ہوتا ہے۔ یہ ویب سائٹس آپ کا IP ایڈریس اور مانگی گئی چیز دیکھتی ہیں، جیسے ہر ویب سائٹ دیکھتی ہے۔ مسائل و فتاویٰ میں آپ کے تلاش کے الفاظ اور کھولے گئے فتاویٰ کے پتے بنوری ٹاؤن کی ویب سائٹ (www.banuri.edu.pk) کو جاتے ہیں؛ فتویٰ کا متن صرف ایپ چلنے تک یادداشت میں رہتا ہے، محفوظ نہیں ہوتا۔</li>
   <li>آواز سے تلاش: مائیک دبانے سے لے کر روکنے، 4 سیکنڈ خاموشی یا 30 سیکنڈ تک آپ کی آواز فون کی اسپیچ سروس کو جاتی ہے (بہت سے فونز پر گوگل کی، جو آواز اپنے سرورز کو بھیج سکتی ہے)۔ ایپ کوئی ریکارڈنگ نہیں رکھتی؛ صرف پہچانا گیا متن تلاش کے لیے ویب سائٹ کو جاتا ہے۔</li>
